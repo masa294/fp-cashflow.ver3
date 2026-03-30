@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-02",
+  "status": "未監修（仮）",
+  "note": "将来FP監修値に差し替え予定",
+  "scenarios": {
+    "A": {
+      "name": "公立中心",
+      "description": "幼稚園〜大学まで主に公立",
+      "costs": {
+        "preschool": 200000,
+        "elementary": 150000,
+        "juniorHigh": 200000,
+        "highSchool": 250000,
+        "university": 600000
+      }
+    },
+    "B": {
+      "name": "ミックス",
+      "description": "中学から私立、大学は私立文系想定",
+      "costs": {
+        "preschool": 250000,
+        "elementary": 200000,
+        "juniorHigh": 600000,
+        "highSchool": 700000,
+        "university": 800000
+      }
+    },
+    "C": {
+      "name": "私立中心",
+      "description": "小学校から私立、大学は私立理系想定",
+      "costs": {
+        "preschool": 400000,
+        "elementary": 800000,
+        "juniorHigh": 900000,
+        "highSchool": 1000000,
+        "university": 1200000
+      }
+    }
+  },
+  "stageMapping": {
+    "preschool": { "minAge": 3, "maxAge": 5, "label": "幼稚園" },
+    "elementary": { "minAge": 6, "maxAge": 11, "label": "小学校" },
+    "juniorHigh": { "minAge": 12, "maxAge": 14, "label": "中学校" },
+    "highSchool": { "minAge": 15, "maxAge": 17, "label": "高校" },
+    "university": { "minAge": 18, "maxAge": 21, "label": "大学" }
+  }
+}
